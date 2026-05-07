@@ -6,11 +6,11 @@
 # ── Your Profile ─────────────────────────────────────
 your_profile:
   name:       "Tanishq Sharma"
-  email:      "lipitanishq@gmail.com"
-  phone:      "+91-8910746393"
+  email:      "tanishq@gmail.com"
+  phone:      "+91-8XXXXXXXX3"
   linkedin:   "https://linkedin.com/in/tanishq"
   portfolio:  "https://tanishq.dev"         # leave blank "" if none
-  cv_path:    r"C:\Users\TANISHQ\Downloads\Tanishq_Sharma_Biotech_Resume.docx"                      # relative or absolute path to your CV
+  cv_path:     "CV.path"                     # relative or absolute path to your CV
   role:       "Biomedical Research Scientist / Immunology Specialist"
 
   # List the skills you want highlighted in every email
@@ -28,8 +28,8 @@ your_profile:
 smtp:
   host:     "smtp.gmail.com"
   port:     587
-  username: "lipitanishq@gmail.com"
-  password: "Tanishq12@34"    # ← replace this
+  username: "tanishq@gmail.com"
+  password: "######"    # ← replace this
   use_tls:  true
 
 
