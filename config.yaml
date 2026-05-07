@@ -1,0 +1,82 @@
+# ════════════════════════════════════════════════════
+#  OutreachBot — config.yaml
+#  Fill in your details below, then run main.py
+# ════════════════════════════════════════════════════
+
+# ── Your Profile ─────────────────────────────────────
+your_profile:
+  name:       "Tanishq Sharma"
+  email:      "lipitanishq@gmail.com"
+  phone:      "+91-8910746393"
+  linkedin:   "https://linkedin.com/in/tanishq"
+  portfolio:  "https://tanishq.dev"         # leave blank "" if none
+  cv_path:    r"C:\Users\TANISHQ\Downloads\Tanishq_Sharma_Biotech_Resume.docx"                      # relative or absolute path to your CV
+  role:       "Biomedical Research Scientist / Immunology Specialist"
+
+  # List the skills you want highlighted in every email
+  skills:
+    - Immunology & Host-Pathogen Interactions
+    - Flow Cytometry & ELISA
+    - CAR-T Cell Research
+    - Molecular Biology (PCR, Western Blot)
+    - Data Analysis & Scientific Writing
+
+
+# ── SMTP (Email Sending) ─────────────────────────────
+# Gmail users: use an App Password, NOT your account password.
+# Create one at: https://myaccount.google.com/apppasswords
+smtp:
+  host:     "smtp.gmail.com"
+  port:     587
+  username: "lipitanishq@gmail.com"
+  password: "Tanishq12@34"    # ← replace this
+  use_tls:  true
+
+
+# ── Email Templates ───────────────────────────────────
+# Supported variables:  {{sender_name}}, {{role}}, {{skills}},
+#   {{phone}}, {{linkedin}}, {{portfolio}}, {{company_name}},
+#   {{company_domain}}, {{company_snippet}}, {{date}}
+template:
+
+  subject: "Exploring Opportunities to Contribute at {{company_name}}"
+
+  body: |
+    Hi {{company_name}} Team,
+
+    I hope this message finds you well. My name is {{sender_name}}, a {{role}}
+    with a strong background in {{skills}}.
+
+    I came across {{company_name}} and was genuinely excited by the work you're
+    doing. I believe my expertise aligns closely with the challenges your team
+    is solving, and I'd love to explore how I might contribute.
+
+    A few things I bring to the table:
+      • Deep knowledge of immunological mechanisms and host-pathogen interactions
+      • Hands-on experience with ELISA, flow cytometry, and molecular assays
+      • Research experience in CAR-T cell therapy and complement systems
+      • Strong analytical and scientific communication skills
+
+    I've attached my CV for your review. I'd be thrilled to connect for a quick
+    call at your convenience to discuss any current or upcoming openings.
+
+    Thank you for your time — looking forward to hearing from you!
+
+    Best regards,
+    {{sender_name}}
+    {{phone}}  |  {{linkedin}}  |  {{portfolio}}
+
+
+# ── Search Settings ───────────────────────────────────
+search:
+  # (Optional) SerpAPI key — 100 free searches/month, much more reliable.
+  # Get one at: https://serpapi.com/
+  serpapi_key: ""
+
+  # If true, fall back to guessing emails like careers@company.com
+  guess_emails: true
+
+
+# ── Rate Limiting ─────────────────────────────────────
+delay_between_emails: 8   # seconds to wait between sends (avoid spam filters)
+max_emails_per_run:   50  # hard cap — safety measure
